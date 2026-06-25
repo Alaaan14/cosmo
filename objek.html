@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Object | COSMO</title>
+    <link rel="stylesheet" href="objek.css">
+</head>
+
+<body>
+    <!-- Navbar Start-->
+    <nav class="navbar">
+        <a href="/" class="logo">
+            <img src="images/cosmo.png" alt="cosmo" height="40" />
+        </a>
+        <ul>
+            <li> <a href="index.html">Beranda</a></li>
+            <li> <a href="planet.html">Planet</a></li>
+            <li> <a href="objek.html">Objek Lain</a></li>
+        </ul>
+    </nav>
+    <!-- Navbar End-->
+    <section class="objek-section">
+        <p class="section-label">Objek Lain</p>
+
+        <div class="objek-card">
+            <img src="images/matahari.png" alt="Matahari">
+            <div class="objek-info">
+                <h2 class="objek-name">Matahari</h2>
+                <p class="objek-desc">Matahari adalah bintang di pusat tata surya kita. Tersusun dari gas hidrogen dan
+                    helium, matahari menghasilkan energi melalui reaksi fusi nuklir di intinya. Gravitasinya yang sangat
+                    besar menjaga semua planet, asteroid, dan komet tetap mengorbit di sekitarnya.</p>
+            </div>
+        </div>
+
+        <div class="objek-card">
+            <img src="images/bulan.png" alt="Bulan">
+            <div class="objek-info">
+                <h2 class="objek-name">Bulan</h2>
+                <p class="objek-desc">Bulan adalah satu-satunya satelit alami Bumi. Jaraknya sekitar 384.400 km dari
+                    Bumi. Bulan tidak memiliki atmosfer sehingga tidak ada cuaca di sana. Gravitasi Bulan mempengaruhi
+                    pasang surut air laut di Bumi dan menstabilkan sumbu rotasi Bumi.</p>
+            </div>
+        </div>
+
+        <div class="objek-card">
+            <img src="images/asteroid.jpg" alt="Asteroid">
+            <div class="objek-info">
+                <h2 class="objek-name">Asteroid</h2>
+                <p class="objek-desc">Asteroid adalah benda berbatu sisa pembentukan tata surya sekitar 4,6 miliar tahun
+                    lalu. Sebagian besar asteroid berada di sabuk asteroid antara Mars dan Jupiter. Ukurannya bervariasi
+                    dari beberapa meter hingga ratusan kilometer.</p>
+            </div>
+        </div>
+
+        <div class="objek-card">
+            <img src="images/komet.jpg" alt="Komet">
+            <div class="objek-info">
+                <h2 class="objek-name">Komet</h2>
+                <p class="objek-desc">Komet adalah benda es dan debu yang mengorbit Matahari dengan lintasan sangat
+                    lonjong. Saat mendekati Matahari, es pada komet menguap membentuk ekor panjang bercahaya yang bisa
+                    terlihat dari Bumi. Komet Halley adalah salah satu yang paling terkenal.</p>
+            </div>
+        </div>
+
+        <div class="objek-card">
+            <img src="images/meteor.png" alt="Meteor">
+            <div class="objek-info">
+                <h2 class="objek-name">Meteor</h2>
+                <p class="objek-desc">Meteor adalah pecahan batu luar angkasa yang masuk ke atmosfer Bumi dan terbakar
+                    akibat gesekan udara, menciptakan kilatan cahaya yang sering disebut bintang jatuh. Jika tidak habis
+                    terbakar dan sampai ke permukaan Bumi, disebut meteorit.</p>
+            </div>
+        </div>
+
+        <div class="objek-card">
+            <img src="images/satelit.png" alt="Satelit Buatan">
+            <div class="objek-info">
+                <h2 class="objek-name">Satelit Buatan</h2>
+                <p class="objek-desc">Satelit buatan adalah objek yang diluncurkan manusia ke orbit Bumi atau benda
+                    langit lainnya. Satelit memiliki berbagai fungsi penting seperti komunikasi (mengirim sinyal TV,
+                    internet, dan telepon), navigasi GPS, pemantauan cuaca, serta penelitian ilmiah luar angkasa.
+                    Satelit pertama yang diluncurkan adalah Sputnik 1 oleh Uni Soviet pada tahun 1957.</p>
+            </div>
+        </div>
+
+        <div class="objek-card">
+            <img src="images/pluto.png" alt="Pluto">
+            <div class="objek-info">
+                <h2 class="objek-name">Pluto</h2>
+                <p class="objek-desc">Pluto ditemukan pada 1930 dan sempat dianggap planet ke-9. Namun pada 2006,
+                    Persatuan Astronomi Internasional (IAU) mengubah definisi planet — sebuah benda langit harus mampu
+                    membersihkan orbitnya dari benda lain. Karena Pluto tidak memenuhi syarat ini, statusnya diturunkan
+                    menjadi planet katai.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Main End-->
+    <script>
+        function toggleInfo(card) {
+            const info = card.querySelector('.object-info');
+            if (info.style.maxHeight && info.style.maxHeight !== '0px') {
+                info.style.maxHeight = '0';
+            } else {
+                info.style.maxHeight = info.scrollHeight + 'px';
+            }
+        }
+    </script>
+</body>
+
+</html>

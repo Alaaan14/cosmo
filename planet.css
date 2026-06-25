@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+body {
+    background-color: #060b18;
+    background-image: url('images/wallpaper.png');
+    /* bisa beda wallpaper dari home */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+.navbar {
+    background-color: transparent;
+    color: #e2e8f0;
+    padding: 10px 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+    max-width: none;
+}
+
+.navbar ul {
+    list-style: none;
+    gap: 25px;
+    display: flex;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 15px;
+    /* kurangi dari 18px */
+    color: #e2e8f0;
+    transition: 0.3s ease;
+}
+
+.navbar ul li a ::before {
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 5px;
+    background-color: navy;
+    transition: 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #38bdf8;
+}
+
+.planets-section {
+    padding: 40px 32px 64px;
+    /* angka pertama = jarak atas */
+    text-align: center;
+}
+
+.section-label {
+    font-size: 25px;
+    letter-spacing: 3px;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    margin-top: 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.planets-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    max-width: 100%;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.planet-card {
+    background: rgba(0, 0, 0, 0.3);
+    /* hitam transparan */
+    border: 0.5px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 20px 12px;
+    cursor: pointer;
+}
+
+.planet-card:hover {
+    background: rgba(167, 139, 250, 0.08);
+    border-color: rgba(167, 139, 250, 0.3);
+}
+
+.planet-card img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 12px;
+    align-items: center;
+}
+
+.planet-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: #e8eaf0;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.planet-fact {
+    font-size: 9px;
+    color: rgba(232, 234, 240, 0.4);
+    line-height: 1.5;
+    text-align: center;
+}
+
+.planet-info {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    font-size: 11px;
+    color: rgba(232, 234, 240, 0.6);
+    margin-top: 10px;
+    line-height: 1.8;
+    border-top: 0.5px solid rgba(255, 255, 255, 0.1);
+    padding-top: 8px;
+    text-align: left;
+}
+
+.planet-toggle {
+    font-size: 10px;
+    color: #a78bfa;
+    margin-top: 8px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.planet-card:hover .planet-toggle {
+    color: #c4b5fd;
+}
